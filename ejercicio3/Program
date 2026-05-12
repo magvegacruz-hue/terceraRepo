@@ -1,0 +1,24 @@
+﻿//puntaje de videojuego
+int [] A=new int [6];
+double alto = 0;
+double contadorPuntaje=0;
+System.Console.WriteLine("Bienvenido.");
+System.Console.WriteLine("A continuacion, ingrese 6 puntajes obtenidos en sus partidas");
+for(int i=0; i<A.Length; i++)
+{
+    System.Console.Write("Partida "+ (i+1)+": ");
+    A[i]=int.Parse(Console.ReadLine()!);
+    if (A[i]>alto)
+    {
+        alto = A[i];
+    }
+    if (A[i]>500)
+    {
+        contadorPuntaje++;
+    }
+}
+Array.Sort(A);
+string puntajesOrdenados = string.Join(", ", A);
+System.Console.WriteLine("El puntaje mas alto ha sido de: "+ alto);
+System.Console.WriteLine(contadorPuntaje +" puntuaciones han superado los 500 puntos.");
+System.Console.WriteLine("Puntajes ordenados de menor a mayor: "+puntajesOrdenados);

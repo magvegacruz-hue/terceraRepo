@@ -1,0 +1,20 @@
+﻿int[] A = new int[7];
+double promedio = 0;
+double alta = 0;
+double baja=100;
+System.Console.WriteLine("Bienvenido.");
+System.Console.WriteLine("Inserte la temperatura segun el dia:");
+for(int i=0; i<A.Length; i++)
+{
+    System.Console.Write("Dia " + (i+1) + ": ");
+    A[i] = int.Parse(Console.ReadLine()!);
+    promedio += A[i];
+    if(A[i]>alta)
+    {
+        alta=A[i];
+    }
+    if(A[i]<baja)
+    {
+        baja=A[i];
+    }
+}

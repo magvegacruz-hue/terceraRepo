@@ -1,0 +1,23 @@
+﻿//inventario de libreria
+int [] A= new int [5];
+double total =0;
+int masVentas=0;
+int catmasVentas=0;
+System.Console.WriteLine("Bienvenido");
+System.Console.WriteLine("Ingrese la cantidad de libros comprados por categoria");
+for (int i=0; i<A.Length;i++)
+{
+    System.Console.Write("Categoria " + (i+1) + ": ");
+    A[i]=int.Parse(Console.ReadLine()!);
+    total+=A[i];
+    if(A[i]>masVentas)
+    {
+        masVentas=A[i];
+        catmasVentas=i+1;
+    }
+    
+}
+double promedio = total/5;
+System.Console.WriteLine("Ha vendido un total de " + total + " libros.");
+System.Console.WriteLine("La categeria con mas ventas ha sido la numero " + catmasVentas);
+System.Console.WriteLine("El promedio de ventas ha sido de " + promedio);

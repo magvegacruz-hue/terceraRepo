@@ -1,0 +1,15 @@
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\bin\Debug\net10.0\semana9lunes.exe
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\bin\Debug\net10.0\semana9lunes.deps.json
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\bin\Debug\net10.0\semana9lunes.runtimeconfig.json
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\bin\Debug\net10.0\semana9lunes.dll
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\bin\Debug\net10.0\semana9lunes.pdb
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.AssemblyInfoInputs.cache
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.AssemblyInfo.cs
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.sourcelink.json
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.dll
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\refint\semana9lunes.dll
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.pdb
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\semana9lunes.genruntimeconfig.cache
+C:\Users\Dell\Desktop\grupo6programacioncs\semana9lunes\obj\Debug\net10.0\ref\semana9lunes.dll

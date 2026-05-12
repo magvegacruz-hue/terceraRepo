@@ -1,0 +1,24 @@
+﻿//Ventas de una tienda
+int[] venta = new int [7];
+int meta150=0;
+int ventatotal=0;
+int min=0;
+System.Console.WriteLine("Bienvenido");
+System.Console.WriteLine("Inserte el monto de ventas segun el dia:");
+for(int i=0; i<venta.Length; i++)
+{
+    System.Console.Write("Dia " + (i+1) + ": ");
+    venta[i]=int.Parse(Console.ReadLine()!);
+    ventatotal += venta[i];
+    min=venta[0];
+    if(venta[i]>150)
+    {
+        meta150++;
+    }
+    if(venta[i]<min)
+    {
+        min=venta[i];
+    }
+}
+System.Console.WriteLine("Las ventas superaron los $150 un total de "+ meta150 + " veces.");
+System.Console.WriteLine("La venta mas baja de fue: "+ min);
